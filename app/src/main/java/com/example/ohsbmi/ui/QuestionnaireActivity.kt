@@ -37,6 +37,7 @@ class QuestionnaireActivity : AppCompatActivity() {
                     R.id.fragment_container_view,
                     QuestionnaireFragment.builder()
                         .setQuestionnaire(questionnaireJson)
+                        .setShowSubmitButton(true)
                         .build()
                 )
             }

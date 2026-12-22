@@ -67,7 +67,7 @@
               "url": "http://hl7.org/fhir/uv/sdc/StructureDefinition/sdc-questionnaire-calculatedExpression",
               "valueExpression": {
                 "language": "text/fhirpath",
-                "expression": "(%resource.item.where(linkId='vitals-group').item.where(linkId='weight-kg').answer.value / ((%resource.item.where(linkId='vitals-group').item.where(linkId='height-cm').answer.value / 100) * (%resource.item.where(linkId='vitals-group').item.where(linkId='height-cm').answer.value / 100))).round(2)"
+                "expression": "iif(%resource.item.where(linkId='vitals-group').item.where(linkId='weight-kg').answer.value.exists() and %resource.item.where(linkId='vitals-group').item.where(linkId='height-cm').answer.value > 0, (%resource.item.where(linkId='vitals-group').item.where(linkId='weight-kg').answer.value / ((%resource.item.where(linkId='vitals-group').item.where(linkId='height-cm').answer.value / 100) * (%resource.item.where(linkId='vitals-group').item.where(linkId='height-cm').answer.value / 100))).round(2), {})"
               }
             }
           ]
