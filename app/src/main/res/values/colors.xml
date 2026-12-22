@@ -1,0 +1,10 @@
+<resources>
+    <color name="primary">#00695C</color>
+    <color name="primary_container">#B2DFDB</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="surface_bg">#F5F7F8</color>
+    <color name="bmi_underweight">#1E88E5</color>
+    <color name="bmi_normal">#2E7D32</color>
+    <color name="bmi_overweight">#F57C00</color>
+    <color name="bmi_obese">#C62828</color>
+</resources>
